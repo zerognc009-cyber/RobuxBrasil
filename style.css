@@ -1,0 +1,274 @@
+/* ================= CSS DO AMIGO (ORIGINAL) ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: #fff;
+  user-select: none;
+  -webkit-user-select: none;
+  overflow-x: hidden;
+}
+
+.topo {
+  background: #121212;
+  padding: 14px 0;
+  border-bottom: 1px solid #2ecc71;
+}
+
+.topo-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo img { height: 40px; display: block; }
+
+.busca {
+  flex: 1; height: 46px; border-radius: 16px; border: 2px solid #2ecc71;
+  background: #0e0e0e; padding: 0 16px; color: #fff; outline: none;
+}
+
+.carrinho {
+  width: 46px; height: 46px; border-radius: 16px;
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  border: none; cursor: pointer; display: flex; align-items: center; justify-content: center;
+}
+
+.carrinho img { height: 22px; }
+
+.banner-container { max-width: 1200px; margin: 40px auto 25px auto; padding: 0 14px; }
+.banner-img { width: 100%; border-radius: 22px; }
+.banner-mobile { display: none; }
+
+.categoria { max-width: 1200px; margin: auto; padding: 20px 14px; }
+.categoria h2 { font-size: 28px; margin-bottom: 16px; position: relative; display: inline-block; }
+.categoria h2::after {
+  content: ""; display: block; height: 3px; width: 50%; background-color: #2ecc71; margin-top: 6px; border-radius: 2px;
+}
+
+.produtos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.offer-card { background: linear-gradient(180deg, #1b1b1b, #121212); border-radius: 22px; padding: 16px; display: flex; flex-direction: column; transition: 0.3s; overflow: hidden; }
+.offer-card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.6); }
+.offer-image-wrapper { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #0b0b0b; border-radius: 18px; overflow: hidden; }
+.offer-image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+.offer-info { display: flex; flex-direction: column; flex: 1; margin-top: 14px; }
+.offer-title { font-size: 16px; font-weight: 500; margin-bottom: 10px; }
+.price-box { display: flex; flex-direction: column; gap: 4px; margin-bottom: 14px; }
+.discount { color: #2ecc71; font-size: 14px; font-weight: 600; }
+.old-price { color: #888; font-size: 14px; text-decoration: line-through; }
+.new-price { color: #2ecc71; font-size: 22px; font-weight: 700; }
+
+.buy-button {
+  margin-top: auto; height: 54px; border-radius: 18px; background: linear-gradient(135deg, #2ecc71, #27ae60);
+  border: none; color: #fff; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer; transition: 0.2s;
+}
+.buy-button:hover { transform: scale(1.04); box-shadow: 0 10px 25px rgba(46,204,113,0.4); }
+.buy-button img { height: 22px; }
+
+/* ================= SEU CSS (RODAPÉ BRUTO COM ANIMAÇÕES) ================= */
+
+/* KEYFRAMES PARA ANIMAÇÕES */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shieldPulse {
+    0% { box-shadow: 0 0 25px rgba(197, 166, 92, 0.6); transform: rotate(-4deg) scale(1); }
+    50% { box-shadow: 0 0 45px rgba(197, 166, 92, 0.9); transform: rotate(-4deg) scale(1.05); }
+    100% { box-shadow: 0 0 25px rgba(197, 166, 92, 0.6); transform: rotate(-4deg) scale(1); }
+}
+
+footer { 
+    background-color: #0a0a0a; 
+    border-top: 1px solid #1a1a1a; 
+    padding: 80px 0 30px 0; 
+    margin-top: 50px; 
+}
+
+.container { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 0 25px; 
+}
+
+.trust-bar { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 40px; 
+    padding-bottom: 50px; 
+    border-bottom: 1px solid #1a1a1a; 
+}
+
+.trust-item { 
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+    transition: 0.4s; 
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.trust-item:nth-child(1) { animation-delay: 0.2s; }
+.trust-item:nth-child(2) { animation-delay: 0.4s; }
+.trust-item:nth-child(3) { animation-delay: 0.6s; }
+
+.trust-item:hover {
+    transform: translateY(-10px);
+}
+
+.trust-item i { 
+    font-size: 32px; 
+    color: #2ecc71; 
+    filter: drop-shadow(0 0 12px rgba(46, 204, 113, 0.6)); 
+    transition: 0.3s;
+}
+
+.trust-item:hover i {
+    filter: drop-shadow(0 0 20px rgba(46, 204, 113, 0.9));
+}
+
+.trust-text h4 { 
+    font-size: 16px; 
+    font-weight: 800; 
+    text-transform: uppercase; 
+}
+
+.trust-text p { 
+    font-size: 14px; 
+    color: #bbbbbb; 
+    font-weight: 600; 
+}
+
+.footer-widgets { 
+    display: grid; 
+    grid-template-columns: 1.5fr 1fr 1fr; 
+    gap: 60px; 
+    padding: 60px 0; 
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.8s;
+    opacity: 0; /* Começa invisível para a animação atuar */
+}
+
+/* Força opacidade 1 após animação */
+.footer-widgets { animation-fill-mode: forwards; }
+
+.widget-title { 
+    color: #ffffff; 
+    font-weight: 800; 
+    text-transform: uppercase; 
+    margin-bottom: 25px; 
+    position: relative;
+}
+
+.widget-title::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 30px;
+    height: 2px;
+    background: #2ecc71;
+    transition: 0.3s;
+}
+
+.footer-widgets div:hover .widget-title::after {
+    width: 60px;
+}
+
+.widget-content p { 
+    color: #cccccc; 
+    font-weight: 600; 
+    font-size: 15px; 
+}
+
+.widget-content ul { 
+    list-style: none; 
+}
+
+.widget-content li { 
+    color: #dddddd; 
+    font-weight: 700; 
+    margin-bottom: 10px; 
+    cursor: pointer; 
+    transition: 0.3s;
+}
+
+.widget-content li:hover {
+    color: #2ecc71;
+    padding-left: 10px;
+}
+
+/* ESCUDO DOURADO */
+.security-sticker-row { 
+    padding: 50px 0; 
+    display: flex; 
+    align-items: center; 
+    gap: 30px; 
+    border-top: 1px solid #1a1a1a; 
+    border-bottom: 1px solid #1a1a1a; 
+}
+
+.shield-sticker-box {
+    width: 85px; height: 85px; 
+    background: linear-gradient(135deg, #c5a65c 0%, #f9e2af 50%, #8a6d29 100%);
+    border-radius: 12px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 25px rgba(197, 166, 92, 0.6); 
+    transform: rotate(-4deg); 
+    flex-shrink: 0;
+    animation: shieldPulse 3s infinite ease-in-out;
+}
+
+.shield-sticker-box i { 
+    color: #ffffff !important; 
+    font-size: 45px !important; 
+}
+
+.security-warning-text { 
+    color: #ffffff; 
+    font-size: 15px; 
+    font-weight: 600; 
+    line-height: 1.6; 
+    text-align: justify; 
+}
+
+/* COPYRIGHT ESTÁTICO */
+.footer-bottom { 
+    padding: 40px 0; 
+    border-top: 1px solid #1a1a1a; 
+    text-align: center; 
+}
+
+
+
+
+/* RESPONSIVIDADE COMBINADA */
+@media (max-width: 1024px) { 
+    .produtos { grid-template-columns: repeat(2, 1fr); } 
+}
+
+@media (max-width: 768px) {
+  .banner-pc { display: none; } 
+  .banner-mobile { display: block; }
+  .produtos { grid-template-columns: 1fr; }
+  .trust-bar, .footer-widgets, .security-sticker-row { 
+      grid-template-columns: 1fr; 
+      flex-direction: column; 
+      text-align: center; 
+  }
+  .heavy-glow-title { font-size: 24px; }
+  .pix-massive-icon i { font-size: 80px !important; }
+  .shield-sticker-box { margin: 0 auto; }
+  .widget-content li:hover { padding-left: 0; transform: scale(1.1); }
+}
